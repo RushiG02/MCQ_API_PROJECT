@@ -1,0 +1,6 @@
+pg:
+  host: "localhost"
+  port: 5432
+  dbname: "mcqdata"
+  user: "postgres"
+  password: "Postgresql123"
